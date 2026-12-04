@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praveen Bharani Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Montserrat:wght@500;600&family=Noto+Serif+Telugu:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a royal invitation held in the hand, calm ivory and gold
+   IDEA a phone-sized invitation card in sage-green embossed paper, sealed, that opens into an ivory palace scroll
+   PICTURE the sealed cover (embossed leaves, gold ribbon, ivory seal); inside, drapes and arches framing the names
+   COLOUR forest night #1f271f around the card, sage paper #6f8a6a, ivory #fbf7ef, antique gold #b8893d, leaf ink #3d5a3c
+   TYPE Great Vibes for names and headings, Playfair Display + Cormorant for text, Montserrat labels, Noto Serif Telugu for slokas
+   LAYOUT the card centred in a gold-rimmed frame on desktop; on a phone the card is the whole screen */
+:root{--night:#1f271f;--sage:#6f8a6a;--ivory:#fbf7ef;--gold:#b8893d;--gold2:#d9b467;--leaf:#3d5a3c;--ink:#2b2622;--muted:#6d655c;--line:#ead9b8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);color:var(--ink);font:17px/1.6 "Cormorant Garamond",Georgia,serif;overflow:hidden}
+.te{font-family:"Noto Serif Telugu","Tiro Telugu",serif}
+.script{font-family:"Great Vibes",cursive;font-weight:400}
+.lbl{font-family:Montserrat,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{height:54px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 max(2vw,14px);border-bottom:1px solid rgba(217,180,103,.18)}
+.brand{font:500 16px Cinzel,serif;color:var(--gold2);letter-spacing:.06em;display:flex;align-items:center;gap:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand svg{flex:none}
+.tbtns{display:flex;gap:10px;flex:none}
+.tb{display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 14px;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#f3eee4;font:500 13px Montserrat,sans-serif;cursor:pointer;text-decoration:none}
+.tb.wa{background:#25d366;border-color:#25d366;color:#fff}
+.tb:focus-visible,.nb:focus-visible,.pill:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+@media(max-width:700px){.tb span{display:none}.tb{width:34px;padding:0;justify-content:center}.brand{font-size:13px}}
+</style>
+<header class="top">
+<div class="brand"><svg width="16" height="15" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15 1 11 1 6.5A5.5 5.5 0 0 1 12 4a5.5 5.5 0 0 1 11 2.5C23 11 19 15 12 21Z" fill="#d9b467"/></svg><span>Praveen &amp; Bharani's Wedding Invitation</span></div>
+<div class="tbtns">
+<button class="tb" id="fsBtn" type="button" aria-label="Full screen mode"><svg width="12" height="14" viewBox="0 0 12 16" aria-hidden="true"><rect x="1" y="1" width="10" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="12.5" r="1" fill="currentColor"/></svg><span>Full Screen Mode</span></button>
+<a class="tb wa" id="waTop" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.5Z" fill="currentColor"/></svg><span>Share on WhatsApp</span></a>
+</div>
+</header>
+
+<style>
+.stage{height:calc(100% - 54px);display:grid;place-items:center;padding:20px 12px}
+.frame{position:relative;width:min(430px,100%);height:min(880px,100%);border-radius:46px;padding:9px;background:#151a15;border:2px solid #8d7442;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.screen{position:relative;height:100%;border-radius:38px;overflow:hidden;background:var(--ivory)}
+.scroll{position:absolute;inset:0 0 62px;overflow-y:auto;overscroll-behavior:contain;scroll-behavior:smooth}
+.scroll::-webkit-scrollbar{width:4px}.scroll::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
+@media(max-width:520px){.stage{padding:0}.frame{width:100%;height:100%;border-radius:0;padding:0;border:0}.screen{border-radius:0}}
+</style>
+<main class="stage">
+<div class="frame">
+<div class="screen">
+
+<style>
+#cover{position:absolute;inset:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;cursor:pointer}
+.half{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 50%,#7d9878,#6a8565 70%,#5e785a);transition:transform 1.2s cubic-bezier(.7,0,.3,1)}
+.half svg{position:absolute;left:0;width:200%;height:auto;opacity:.55}
+.half.r svg{left:-100%}
+.half .t{top:6%}.half .b{bottom:6%;transform:scaleY(-1)}
+.ribbon{position:absolute;left:50%;top:0;bottom:0;width:10px;transform:translateX(-50%);background:linear-gradient(90deg,#a87b2e,#f2d48a,#b8893d);z-index:2;transition:opacity .4s}
+#cover.open .half.l{transform:translateX(-101%)}#cover.open .half.r{transform:translateX(101%)}
+#cover.open .ribbon,#cover.open .sealbox{opacity:0}
+.sealbox{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:16px;z-index:3;transition:opacity .4s}
+.seal{width:170px;height:170px;border:0;padding:0;background:none;cursor:pointer;filter:drop-shadow(0 10px 14px rgba(0,0,0,.35))}
+.pill{display:inline-flex;align-items:center;gap:10px;height:36px;padding:0 22px;border-radius:30px;border:1.5px solid var(--gold);background:#f7f2e8;color:#3b342b;font:600 12px Montserrat,sans-serif;letter-spacing:.2em;cursor:pointer}
+.pill i{font-style:normal;color:var(--gold);font-size:10px}
+.lang{margin-top:auto}
+</style>
+<div id="cover" role="dialog" aria-label="Sealed invitation cover">
+<div class="half l"><svg class="t" viewBox="0 0 420 220" aria-hidden="true"><use href="#branches"/></svg><svg class="b" viewBox="0 0 420 220" aria-hidden="true"><use href="#branches"/></svg></div>
+<div class="half r"><svg class="t" viewBox="0 0 420 220" aria-hidden="true"><use href="#branches"/></svg><svg class="b" viewBox="0 0 420 220" aria-hidden="true"><use href="#branches"/></svg></div>
+<div class="ribbon"></div>
+<div class="sealbox">
+<button class="seal" id="openSeal" aria-label="Tap to open invitation">
+<svg viewBox="0 0 200 200" width="170" height="170" aria-hidden="true">
+<defs><radialGradient id="sg" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fffaf0"/><stop offset=".65" stop-color="#efe2cb"/><stop offset="1" stop-color="#cdb390"/></radialGradient></defs>
+<path id="scal" fill="url(#sg)" d=""/>
+<circle cx="100" cy="100" r="58" fill="none" stroke="#c9ad7f" stroke-width="1.5"/>
+<circle cx="100" cy="100" r="52" fill="#fbf5ea" opacity=".6"/>
+<text x="84" y="104" text-anchor="middle" font-family="Playfair Display, serif" font-size="54" fill="#8a6a35">P</text>
+<text x="116" y="132" text-anchor="middle" font-family="Great Vibes, cursive" font-size="58" fill="#8a6a35">B</text>
+</svg>
+</button>
+<button class="pill" id="openPill" type="button"><i>&#9654;</i>TAP TO OPEN</button>
+<p class="lbl" style="margin:4px 0 0;color:#eef2e6;font-size:13px">ఆహ్వానం తెరవండి</p>
+</div>
+</div>
+
+<style>
+.vr{position:absolute;top:16px;right:16px;z-index:15;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px;border-radius:24px;border:1px solid #f2d48a;background:linear-gradient(#d6ac4f,#a87b2e);color:#fff;font:600 12px Montserrat,sans-serif;letter-spacing:.16em;cursor:pointer;box-shadow:0 6px 16px rgba(120,90,30,.35)}
+.vr:focus-visible{outline:2px solid #2b2622;outline-offset:2px}
+#vm{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:rgba(10,12,10,.82);padding:16px}
+#vm.on{display:grid}
+.vmb{position:relative;width:min(400px,100%);border:1px solid #8d7442;border-radius:26px;overflow:hidden;background:#111811}
+.vmb video{display:block;width:100%;max-height:calc(100svh - 140px);aspect-ratio:9/16;background:#000}
+.vmf{display:flex;justify-content:center;padding:14px}
+.vmf a{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 24px;border-radius:24px;background:linear-gradient(#d6ac4f,#a87b2e);color:#fff;font:600 12px Montserrat,sans-serif;letter-spacing:.14em;text-decoration:none}
+.vmx{position:absolute;top:10px;right:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.55);color:#fff;font-size:18px;cursor:pointer}
+</style>
+<button class="vr" id="vrBtn" type="button"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M10 8l6 4-6 4Z" fill="#a87b2e"/></svg>VIDEO REEL</button>
+<div class="scroll" id="scroll">
+
+<style>
+.hero{position:relative;min-height:760px;text-align:center;padding:96px 26px 60px;background:linear-gradient(#fbf7ef,#f6efe2 70%,#efe6d4);overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative}
+.om{font:italic 500 14px Montserrat,sans-serif;color:#8a6a35;letter-spacing:.06em;margin:10px 0 0}
+.om.te{font-style:normal;font-size:15px;letter-spacing:0}
+.hr{width:50px;height:1px;background:var(--gold);margin:12px auto 26px}
+.nm{font-size:44px;line-height:1.1;color:#2b2622;margin:0}
+.nmte{font:600 17px "Noto Serif Telugu",serif;color:var(--leaf);margin:2px 0 6px}
+.par{font:italic 500 16px "Playfair Display",serif;color:#6d655c;margin:0;line-height:1.55}
+.amp{font-family:"Great Vibes",cursive;font-size:44px;color:var(--gold);line-height:1;margin:18px 0 14px}
+.scrollcue{margin-top:56px;font:500 12px Montserrat,sans-serif;letter-spacing:.2em;color:#5d574f}
+.scrollcue svg{display:block;margin:6px auto 0}
+</style>
+<section class="hero">
+<svg class="bg" viewBox="0 0 412 760" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+<defs>
+<linearGradient id="dr" x1="0" x2="1"><stop offset="0" stop-color="#efe5d2"/><stop offset=".5" stop-color="#fffaf1"/><stop offset="1" stop-color="#e6dac3"/></linearGradient>
+<linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9dfcd"/><stop offset="1" stop-color="#f6efe2"/></linearGradient>
+<g id="bloom"><circle r="9" fill="#fffdf8"/><circle r="9" fill="none" stroke="#e8dccb"/><circle r="3" fill="#f1e2c6"/></g>
+</defs>
+<g opacity=".8">
+<path d="M58 760V300a48 48 0 0 1 96 0V760M258 760V300a48 48 0 0 1 96 0V760" fill="url(#ar)" stroke="#e3d5bd"/>
+<path d="M0 760V330a30 30 0 0 1 40 0V760M372 760V330a30 30 0 0 1 40 0V760" fill="#efe6d6"/>
+</g>
+<g opacity=".9"><path d="M150 680q56-40 112 0v40H150Z" fill="#eee4d2"/><ellipse cx="206" cy="680" rx="80" ry="14" fill="#e6dac6"/><path d="M196 610h20v70h-20Z" fill="#e9dfcd"/><ellipse cx="206" cy="610" rx="34" ry="9" fill="#efe6d6"/></g>
+<g id="urnL"><path d="M54 640h44l-8 36H62Z" fill="#e7dccb"/></g>
+<g transform="translate(358 0)"><path d="M0 640h44l-8 36H8Z" fill="#e7dccb" transform="translate(-54 0)"/></g>
+<g id="flw"></g>
+<path d="M0 0H412V40Q310 120 206 70Q102 120 0 40Z" fill="url(#dr)"/>
+<path d="M0 30Q100 120 206 66Q312 120 412 30" fill="none" stroke="#e2c99a" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+<path d="M0 0H44Q60 200 34 380Q20 340 0 330Z" fill="url(#dr)"/>
+<path d="M412 0H368Q352 200 378 380Q392 340 412 330Z" fill="url(#dr)"/>
+<path d="M20 30Q40 200 22 350M392 30Q372 200 390 350" stroke="#e0d2b9" fill="none"/>
+<rect y="560" width="412" height="200" fill="url(#fade)" opacity="0"/>
+</svg>
+<div class="in">
+<svg width="18" height="17" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15 1 11 1 6.5A5.5 5.5 0 0 1 12 4a5.5 5.5 0 0 1 11 2.5C23 11 19 15 12 21Z" fill="#b8893d"/></svg>
+<p class="om te">॥ శ్రీ గణేశాయ నమః ॥ శ్రీ వేంకటేశ్వరాయ నమః ॥</p>
+<p class="om" style="font-size:12px">shree ganeshaya namah · shree venkateshwaraya namah</p>
+<div class="hr"></div>
+<h1 class="nm script">Venkata Sai Praveen</h1>
+<p class="nmte">చి॥ వెంకట సాయి ప్రవీణ్</p>
+<p class="par">Elder son of Sri Sivva Narayana Rao<br>&amp; Smt. Rajeswari</p>
+<div class="amp">&amp;</div>
+<h1 class="nm script">Bharani Jagadamba</h1>
+<p class="nmte">చి॥ల॥సౌ॥ భరణి జగదాంబ</p>
+<p class="par">Younger daughter of Sri Kanumuri Veera Venkata Subrahmanyam<br>&amp; Smt. Parvathi Devi, Tuni</p>
+<p class="par" style="font-size:14px;margin-top:10px">(With the blessings of Smt. Sivva Rama Mani &amp; Late Sri Sivva Prakasha Rao)</p>
+<div class="scrollcue">SCROLL TO CELEBRATE<svg width="14" height="9" viewBox="0 0 14 9" aria-hidden="true"><path d="M1 1l6 6 6-6" fill="none" stroke="#5d574f" stroke-width="1.6"/></svg></div>
+</div>
+</section>
+
+<style>
+.sec{padding:40px 20px;text-align:center;background:#f8f4ec}
+.box{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px 22px 28px;box-shadow:0 10px 30px rgba(120,95,50,.12)}
+.box .c{position:absolute;width:18px;height:18px;border:2px solid var(--gold)}
+.c1{top:14px;left:14px;border-right:0!important;border-bottom:0!important}.c2{top:14px;right:14px;border-left:0!important;border-bottom:0!important}.c3{bottom:14px;left:14px;border-right:0!important;border-top:0!important}.c4{bottom:14px;right:14px;border-left:0!important;border-top:0!important}
+.sl{font:700 17px/1.9 "Noto Serif Telugu",serif;color:var(--leaf);margin:0}
+.slcap{font:500 12px Montserrat,sans-serif;color:var(--gold);margin:6px 0 0;letter-spacing:.04em}
+.inv{font:italic 500 19px/1.75 "Cormorant Garamond",serif;color:#4a443d;margin:22px 0 0}
+.inv b{font:700 21px "Playfair Display",serif;font-style:normal;color:var(--leaf)}
+.orn{display:block;margin:14px auto 0}
+</style>
+<section class="sec" style="padding-top:20px">
+<div class="box"><span class="c c1"></span><span class="c c2"></span><span class="c c3"></span><span class="c c4"></span>
+<p class="sl">॥ శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ ।<br>ప్రసన్నవదనం ధ్యాయేత్ సర్వవిఘ్నోపశాంతయే ॥</p>
+<svg class="orn" width="120" height="10" viewBox="0 0 120 10" aria-hidden="true"><use href="#orn"/></svg>
+<p class="sl" style="margin-top:12px">॥ శ్రీరామ పత్నీ జనకస్య పుత్రీ సీతాంగనా సుందర కోమలాంగీ ।<br>భూగర్భజాతా భువనైకమాతా వధూవరాభ్యాం వరదా భవంతు ॥</p>
+<p class="inv">Together with our families, we invite you to share in the joy and blessings of the wedding celebration of <b>Praveen</b> &amp; <b>Bharani</b>.</p>
+<svg class="orn" width="70" height="14" viewBox="0 0 70 14" aria-hidden="true"><path d="M10 12C4 8 1 6 1 3.5A2.5 2.5 0 0 1 6 2.4 2.5 2.5 0 0 1 11 3.5C11 6 8 8 10 12Z" transform="translate(4 0)" fill="#e6d3ac"/><path d="M35 1l2 5 5 1-5 2-2 5-2-5-5-2 5-1Z" fill="#d9b467"/><path d="M10 12C4 8 1 6 1 3.5A2.5 2.5 0 0 1 6 2.4 2.5 2.5 0 0 1 11 3.5C11 6 8 8 10 12Z" transform="translate(50 0)" fill="#e6d3ac"/></svg>
+</div>
+</section>
+
+
+<style>
+.tcard{font-family:"Noto Serif Telugu",serif;font-size:15px;line-height:1.9;color:#3f3a34}
+.tcard p{margin:0 0 10px}
+.tcard .tt{font-weight:700;font-size:19px;color:#7b1430;margin-bottom:14px}
+.tcard .who{font-weight:700;font-size:18px;color:var(--leaf)}
+.h2{font-family:"Great Vibes",cursive;font-size:46px;line-height:1.1;color:#2b2622;margin:0}
+.flou{display:block;margin:8px auto 14px}
+</style>
+<section class="sec" style="padding-top:10px">
+<h2 class="h2">Shubha Lekha</h2>
+<svg class="flou" width="150" height="12" viewBox="0 0 150 12" aria-hidden="true"><use href="#flou"/></svg>
+<div class="box tcard"><span class="c c1"></span><span class="c c2"></span><span class="c c3"></span><span class="c c4"></span>
+<p class="tt">శివ్వా వారి వివాహ ఆహ్వాన శుభపత్రిక</p>
+<p>శ్రీమతి శివ్వా రమామణి మరియు కీ॥శే॥ శ్రీ శివ్వా ప్రకాశరావు దంపతుల ఆశీస్సులతో…</p>
+<p>శ్రీమతి &amp; శ్రీ శివ్వా కమలాకరరావు, నిర్మల దంపతులు వ్రాయు శుభలేఖార్థములు</p>
+<p>నా సోదరుడు చి॥ శివ్వా నారాయణరావు, శ్రీమతి రాజేశ్వరి దంపతుల ప్రథమ పుత్రుడు</p>
+<p class="who">వరుడు: చి॥ వెంకట సాయి ప్రవీణ్ <span style="font:500 13px Montserrat,sans-serif;color:var(--muted)">B.Tech. (Software)</span></p>
+<p class="who">వధువు: చి॥ల॥సౌ॥ భరణి జగదాంబ <span style="font:500 13px Montserrat,sans-serif;color:var(--muted)">B.Tech. (Software)</span></p>
+<p>(తుని వాస్తవ్యులు శ్రీమతి &amp; శ్రీ కనుమూరి వీర వెంకట సుబ్రహ్మణ్యం, పార్వతీదేవి దంపతుల కనిష్ఠ పుత్రిక)</p>
+<p style="margin:0">ఇచ్చి వివాహము జరిపించుటకు పెద్దలు నిశ్చయించిరి.</p>
+</div>
+</section>
+
+<style>
+.hint{font:500 15px Montserrat,sans-serif;color:#6d655c;margin:0 0 22px;line-height:1.6}
+.scr{position:relative;border:2px solid #c9a35a;border-radius:28px;background:linear-gradient(#fffdf8,#f7f0e2);padding:34px 18px 30px;overflow:hidden;box-shadow:0 10px 26px rgba(120,95,50,.12)}
+.forever{font:italic 500 18px "Cormorant Garamond",serif;color:#6d655c;margin:0}
+.inv2{font-family:"Great Vibes",cursive;font-size:46px;color:var(--leaf);margin:2px 0 10px;line-height:1.1}
+.dt{font:700 24px "Playfair Display",serif;color:#2b2622}
+.dd{font:600 13px Montserrat,sans-serif;color:var(--gold);letter-spacing:.06em;margin:6px 0 0}
+.vn{font:500 14px Montserrat,sans-serif;color:#5d574f;margin:14px 0 18px}
+.btnG{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 26px;border-radius:30px;background:linear-gradient(#5b7a57,#3d5a3c);color:#fff;font:600 13px Montserrat,sans-serif;letter-spacing:.16em;text-decoration:none;box-shadow:0 8px 18px rgba(61,90,60,.3)}
+#scr{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .7s}
+#scr.gone{opacity:0;pointer-events:none}
+.revd{display:none;margin:16px 0 0;font:600 14px Montserrat,sans-serif;color:var(--leaf)}
+.revd.on{display:block}
+.cdh{font:600 13px Montserrat,sans-serif;letter-spacing:.2em;color:#a07a30;margin:40px 0 16px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cd div{background:linear-gradient(#fffdf8,#f7efdf);border:1px solid #ecdcb9;border-radius:14px;padding:14px 0 10px}
+.cd b{display:block;font:700 30px "Playfair Display",serif;color:var(--leaf);font-variant-numeric:tabular-nums;line-height:1.2}
+.cd span{display:block;font:600 12px Montserrat,sans-serif;color:#a07a30;letter-spacing:.06em;margin-top:6px}
+.until{font:italic 500 15px "Cormorant Garamond",serif;color:#6d655c;margin:14px 0 0}
+</style>
+<section class="sec">
+<h2 class="h2">Scratch to Reveal</h2>
+<svg class="flou" width="150" height="12" viewBox="0 0 150 12" aria-hidden="true"><use href="#flou"/></svg>
+<p class="hint">Rub your finger or mouse over the heart to uncover the sacred muhurtham!</p>
+<div class="scr">
+<p class="forever">Our forever begins</p>
+<h3 class="inv2">You're Invited!</h3>
+<div class="dt">December 11, 2026</div>
+<div class="dd">FRIDAY NIGHT • 4:10 AM (SAT) IST</div>
+<p class="te" style="margin:8px 0 0;font-size:14px;color:#6d655c">శుక్రవారం రాత్రి 4:10 గం॥ · తులా లగ్నం</p>
+<div class="vn">Sri Sai Vedika Function Hall, Tuni</div>
+<a class="btnG" id="saveTop" href="#" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" stroke="#fff" stroke-width="2" fill="none"/></svg>SAVE THE DATE</a>
+<canvas id="scr" aria-hidden="true"></canvas>
+</div>
+<p class="revd" id="revd">Revealed! We cannot wait to celebrate with you!</p>
+<button class="pill" id="revBtn" type="button" style="margin-top:16px;letter-spacing:.08em">Reveal without scratching</button>
+<p class="cdh">COUNTDOWN TO THE BIG DAY</p>
+<div class="cd" id="cd"><div><b id="d">--</b><span>Days</span></div><div><b id="h">--</b><span>Hours</span></div><div><b id="m">--</b><span>Mins</span></div><div><b id="s">--</b><span>Secs</span></div></div>
+<p class="until" id="until">Until Friday night, December 11, 2026 • 4:10 AM IST (Saturday)</p>
+</section>
+
+<style>
+.tl{position:relative;padding-left:30px;text-align:start}
+.tl::before{content:"";position:absolute;left:10px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--gold),var(--leaf))}
+.ev{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 18px;margin-bottom:22px;box-shadow:0 8px 22px rgba(120,95,50,.08)}
+.ev::before{content:"";position:absolute;left:-27px;top:22px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+.ev.main::before{background:var(--gold2);border-color:var(--leaf)}
+.evtop{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px}
+.chip{display:inline-block;padding:4px 12px;border-radius:20px;font:600 11px Montserrat,sans-serif;letter-spacing:.12em;background:#f8edd6;color:#8a6a2a}
+.chip.b{background:#e6eef6;color:#2e5b86}
+.ev h4{font:700 22px/1.25 "Playfair Display",serif;margin:10px 0 2px;color:#2b2622}
+.ev .tte{font:600 14px "Noto Serif Telugu",serif;color:var(--leaf);margin:0}
+.tm{display:flex;align-items:center;gap:6px;font:600 15px Montserrat,sans-serif;color:#a07a30;margin:6px 0}
+.ev p.ds{font:500 17px/1.5 "Cormorant Garamond",serif;color:#6d655c;margin:0}
+.thumb{width:104px;height:104px;border-radius:14px;overflow:hidden;border:1px solid var(--line);position:relative}
+.thumb span{position:absolute;left:0;right:0;bottom:0;background:rgba(30,28,24,.72);color:#f4e6c7;font:600 9px Montserrat,sans-serif;letter-spacing:.04em;text-align:center;padding:4px 0}
+.evb{border-top:1px dashed #e8d6b0;margin-top:14px;padding-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between}
+.th{font:600 13px Montserrat,sans-serif;color:#8a6a2a}
+.dots{display:flex;gap:6px}.dots i{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+.loc{display:flex;align-items:center;gap:6px;font:600 13px Montserrat,sans-serif;color:#2e5b86}
+.mb{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px;border-radius:20px;background:#eef3f8;border:1px solid #b9cde0;color:#2e5b86;font:600 13px Montserrat,sans-serif;text-decoration:none}
+.evtop{display:block}
+.ev h4{font:700 24px/1.2 "Playfair Display",serif;margin:14px 0 4px}
+.ev .tte{margin:0 0 10px}
+.tm{margin:0 0 10px!important}
+.evt{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;border-top:1px dashed #e8d6b0;margin-top:16px;padding-top:16px}
+.evt .thumb{width:96px;height:96px}
+.evt .th{display:block;line-height:1.4}
+.wear{font:500 14px/1.45 Montserrat,sans-serif;color:#6d655c;margin:6px 0 10px}
+.evt+.evb{border-top:0;margin-top:12px;padding-top:0}
+.pan{font:500 13px "Noto Serif Telugu",serif;color:#6d655c;margin:8px 0 0;line-height:1.7}
+</style>
+<section class="sec">
+<svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><circle cx="11" cy="17" r="8" fill="none" stroke="#c9a35a" stroke-width="2.5"/><circle cx="23" cy="17" r="8" fill="none" stroke="#c9a35a" stroke-width="2.5"/><path d="M8 6l3-4 3 4-3 3Z" fill="#c9a35a"/></svg>
+<h2 class="h2">Program Timeline</h2>
+<svg class="flou" width="150" height="12" viewBox="0 0 150 12" aria-hidden="true"><use href="#flou"/></svg>
+<div class="tl">
+<article class="ev main">
+<div class="evtop"><div><span class="chip">FRIDAY, DEC 11 • WEDDING DAY</span>
+<h4>Sumuhurtham &amp; Kalyanam</h4><p class="tte">సుముహూర్తం · కళ్యాణం</p>
+<div class="tm"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#a07a30" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#a07a30" stroke-width="2" fill="none"/></svg>4:10 AM · early hours of Saturday</div></div></div>
+<p class="ds">The sacred muhurtham in Tula lagnam, as the couple take the seven steps with Agni as witness.</p>
+<p class="pan">స్వస్తిశ్రీ చాంద్రమానేన శ్రీ పరాభవ నామ సం॥ మార్గశిర మాస తత్కాల తదియ, ఉత్తరాషాఢ నక్షత్రయుక్త తులా లగ్నమందు (తె॥వా॥ స్థిరవారం)</p>
+<div class="evt">
+<div class="thumb"><svg viewBox="0 0 120 120" width="100%" height="100%" aria-hidden="true"><use href="#kalasam"/></svg></div><div><span class="th">Theme: Royal • Traditional Telugu</span><p class="wear">Couple in pancha &amp; pattu saree</p><span class="dots"><i style="background:#7b1430"></i><i style="background:#c9a035"></i><i style="background:#fbf3e2"></i><i style="background:#2f6b3a"></i></span></div></div>
+<div class="evb"><span class="loc"><svg width="11" height="14" viewBox="0 0 12 16" aria-hidden="true"><path d="M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6Zm0 8.5A2.5 2.5 0 1 1 6 3.5a2.5 2.5 0 0 1 0 5Z" fill="#2e5b86"/></svg>Sri Sai Vedika Function Hall, Tuni</span><a class="mb" href="https://www.google.com/maps/search/?api=1&amp;query=Sri+Sai+Vedika+Function+Hall+GNT+Road+Tuni" target="_blank" rel="noopener">Maps</a></div>
+</article>
+<article class="ev main">
+<div class="evtop"><div><span class="chip b">MONDAY, DEC 14 • RECEPTION</span>
+<h4>Reception &amp; Dinner</h4><p class="tte">విందు · రిసెప్షన్</p>
+<div class="tm"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#a07a30" stroke-width="2"/><path d="M12 7v5l3 2" stroke="#a07a30" stroke-width="2" fill="none"/></svg>7:00 PM onwards</div></div></div>
+<p class="ds">A joyous evening reception and grand dinner with family and loved ones.</p>
+<div class="evt">
+<div class="thumb"><svg viewBox="0 0 120 120" width="100%" height="100%" aria-hidden="true"><use href="#feast"/></svg></div><div><span class="th">Theme: Evening • Indo-Western</span><p class="wear">Couple in suit &amp; gown</p><span class="dots"><i style="background:#1f2a3d"></i><i style="background:#c9a7d9"></i><i style="background:#e8d6a2"></i><i style="background:#fbf3e2"></i></span></div></div>
+<div class="evb"><span class="loc"><svg width="11" height="14" viewBox="0 0 12 16" aria-hidden="true"><path d="M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6Zm0 8.5A2.5 2.5 0 1 1 6 3.5a2.5 2.5 0 0 1 0 5Z" fill="#2e5b86"/></svg>Metro Convention, Vizianagaram</span><a class="mb" href="https://link.getqr.com/u8oY4Oc" target="_blank" rel="noopener">Maps</a></div>
+</article>
+</div>
+</section>
+
+<style>
+.vc{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 20px;margin-bottom:22px;box-shadow:0 8px 22px rgba(120,95,50,.08)}
+.vc h3{font:600 22px/1.3 Cinzel,serif;color:#2b2622;margin:14px 0 8px;letter-spacing:.04em}
+.vc .ad{font:500 15px/1.6 Montserrat,sans-serif;color:#5d574f;margin:0}
+.vc .adte{font:500 14px/1.7 "Noto Serif Telugu",serif;color:#6d655c;margin:6px 0 0}
+.vc .evs{font:italic 500 16px "Cormorant Garamond",serif;color:#8a6a2a;margin:10px 0 0}
+.qr{width:150px;margin:16px auto 0;padding:10px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.qr img{display:block;width:100%;height:auto}
+.qr p{font:600 10px Montserrat,sans-serif;letter-spacing:.14em;color:#6d655c;margin:8px 0 0}
+.go{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;margin-top:16px;border-radius:30px;border:1.5px solid var(--gold);color:#6b5226;background:#fdf7ea;font:600 13px Montserrat,sans-serif;text-decoration:none}
+</style>
+<section class="sec" id="venues">
+<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z" fill="#d9b467"/><path d="M9 3v15M15 6v15" stroke="#f8f4ec" stroke-width="1.2"/></svg>
+<h2 class="h2">Wedding Venues</h2>
+<svg class="flou" width="150" height="12" viewBox="0 0 150 12" aria-hidden="true"><use href="#flou"/></svg>
+<div class="vc"><span class="chip">MARRIAGE &amp; MUHURTHAM VENUE</span>
+<h3>SRI SAI VEDIKA FUNCTION HALL</h3>
+<p class="ad">G.N.T. Road, Opp. Jeedipikkala Factory,<br>Tuni, Andhra Pradesh</p>
+<p class="adte">శ్రీ సాయి వేదిక ఫంక్షన్ హాల్, జి.యన్.టి. రోడ్, జీడిపిక్కల ఫ్యాక్టరీ ఎదురుగా, తుని.</p>
+<p class="evs">Sumuhurtham • Friday, December 11, 2026 • 4:10 AM (Sat)</p>
+<a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Sri+Sai+Vedika+Function+Hall+GNT+Road+Tuni" target="_blank" rel="noopener">Open Marriage Venue Maps</a>
+</div>
+<div class="vc"><span class="chip b">RECEPTION VENUE • MONDAY, DEC 14</span>
+<h3>METRO CONVENTION</h3>
+<p class="ad">Kalyana Mastu Hall, Pradeep Nagar,<br>Vizianagaram, Andhra Pradesh</p>
+<p class="adte">మెట్రో కన్వెన్షన్ (కళ్యాణ మస్తు హాల్), ప్రదీప్ నగర్, విజయనగరం.</p>
+<p class="evs">Reception &amp; Dinner • Monday, December 14, 2026 • 7:00 PM onwards</p>
+<div class="qr"><img src="data:image/png;base64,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" alt="QR code for the reception venue location"><p>SCAN FOR RECEPTION VENUE</p></div>
+<a class="go" href="https://link.getqr.com/u8oY4Oc" target="_blank" rel="noopener">Open Reception Venue Maps</a>
+</div>
+</section>
+
+<style>
+.fin{padding:44px 24px 40px;text-align:center;background:linear-gradient(#f8f4ec,#efe5d2)}
+.fin h3{font-family:"Great Vibes",cursive;font-size:42px;margin:6px 0 4px;color:#2b2622;font-weight:400}
+.fin p{margin:0 0 8px;color:#5d574f}
+.fin .bf{font:600 13px Montserrat,sans-serif;letter-spacing:.08em;color:#a07a30}
+.fin .ab{font:500 15px/1.85 "Noto Serif Telugu",serif;color:#4a443d;margin:16px 0}
+.fin .host{font:700 17px "Noto Serif Telugu",serif;color:var(--leaf)}
+.fin .love{display:inline-block;margin-top:14px;padding:8px 18px;border-top:1px solid #d9c49a;border-bottom:1px solid #d9c49a;font:italic 500 17px "Cormorant Garamond",serif;color:#6b5226}
+</style>
+<footer class="fin">
+<svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><circle cx="14" cy="18" r="9" fill="none" stroke="#c9a35a" stroke-width="3"/><circle cx="26" cy="18" r="9" fill="none" stroke="#d9b467" stroke-width="3"/><path d="M11 6l3-5 3 5-3 3Z" fill="#9fd3e6"/></svg>
+<h3>Praveen &amp; Bharani</h3>
+<p class="bf">BEGINNING OF FOREVER • DECEMBER 11 – 14, 2026</p>
+<p style="font-size:16px">Wedding: Sri Sai Vedika, Tuni • Reception: Metro Convention, Vizianagaram</p>
+<p class="ab">ఏడడుగుల పయనంతో పంచభూతాల సాక్షిగా ఒకటి చేసే సుముహూర్తంలో మీరంతా విచ్చేసి నూతన వధూవరులను ఆశీర్వదించ ప్రార్థన…</p>
+<p class="te" style="font-size:14px">ఇట్లు మీ ఆగమనాభిలాషులు</p>
+<p class="host">శివ్వా నారాయణరావు, రాజేశ్వరి దంపతులు</p>
+<p class="te" style="font-size:13px">కుటుంబ సభ్యులు మరియు బంధుమిత్రుల అభినందనలతో…</p>
+<span class="love">With love &amp; gratitude from the Sivva &amp; Kanumuri families</span>
+</footer>
+
+</div>
+
+<style>
+.nav{position:absolute;left:0;right:0;bottom:0;height:62px;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid #eee3cf;z-index:10}
+.nb{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#5d574f;font:600 11px Montserrat,sans-serif;text-decoration:none;background:none;border:0;cursor:pointer}
+.nb.on{color:#a07a30}
+</style>
+<nav class="nav" aria-label="Quick actions">
+<a class="nb" id="saveNav" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2"/></svg>Save Date</a>
+<button class="nb on" id="dirNav" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l7.5 3 3 7.5Z" fill="currentColor"/></svg>Directions</button>
+<a class="nb" id="waNav" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 16l1-3a4 4 0 1 1 2 2Z" fill="currentColor"/></svg>Share</a>
+</nav>
+
+</div>
+</div>
+</main>
+
+<div id="vm" role="dialog" aria-label="Invitation video reel"><div class="vmb"><button class="vmx" id="vmX" type="button" aria-label="Close video">&#10005;</button><video id="vmV" src="reel.mp4" controls playsinline preload="metadata"></video><div class="vmf"><a href="reel.mp4" download="Praveen_Bharani_Wedding_Invitation.mp4"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" stroke="#fff" stroke-width="2.4" fill="none"/></svg>DOWNLOAD VIDEO</a></div></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="orn" viewBox="0 0 120 10"><path d="M0 5H48M72 5H120" stroke="#d9b467"/><path d="M60 0l5 5-5 5-5-5Z" fill="#c9a35a"/></symbol>
+<symbol id="flou" viewBox="0 0 150 12"><path d="M0 6H58M92 6H150" stroke="#c9a35a"/><path d="M75 1c-4 0-7 3-7 5s3 5 7 5c-2-1-3-3-3-5s1-4 3-5Zm0 0c4 0 7 3 7 5s-3 5-7 5c2-1 3-3 3-5s-1-4-3-5Z" fill="#c9a35a"/></symbol>
+<symbol id="branches" viewBox="0 0 420 220"><g fill="none" stroke="#a9bfa3" stroke-width="2.4" stroke-linecap="round"><path d="M-10 150Q100 60 210 120T430 70"/><path d="M-10 60Q90 20 180 60"/><path d="M240 30Q330 10 430 40"/></g><g id="lv"></g></symbol>
+<symbol id="kalasam" viewBox="0 0 120 120"><rect width="120" height="120" fill="#6e1129"/><circle cx="60" cy="52" r="46" fill="#7f1a36"/>
+<g fill="#f2d48a" opacity=".5"><circle cx="14" cy="16" r="1.6"/><circle cx="106" cy="20" r="1.6"/><circle cx="100" cy="64" r="1.2"/><circle cx="16" cy="70" r="1.2"/></g>
+<ellipse cx="60" cy="114" rx="46" ry="4" fill="#4f0b1d"/>
+<g id="gr">
+<path d="M28 76h30l3 36H25Z" fill="#fbf7ef"/><path d="M25 108h36l.4 4H24.6Z" fill="#d9a21b"/><path d="M43 78v34" stroke="#e8dfcf" stroke-width="1.2"/>
+<path d="M27 44q16-6 32 0l2 34H25Z" fill="#fffdf8"/><path d="M27 46l4 30M59 46l-4 30" stroke="#e8dfcf"/>
+<path d="M23 48q-3 18 0 30h5l1-28ZM63 48q3 18 0 30h-5l-1-28Z" fill="#fffdf8"/>
+<circle cx="25.5" cy="80" r="3" fill="#b97b52"/><circle cx="60.5" cy="80" r="3" fill="#b97b52"/>
+<path d="M30 45L56 72l3-3L36 44Z" fill="#e8c46a"/>
+<rect x="39" y="38" width="8" height="7" fill="#b07049"/>
+<circle cx="43" cy="30" r="11" fill="#b97b52"/>
+<path d="M32 28q0-13 11-13t11 13q-3-7-11-7t-11 7Z" fill="#1d1512"/>
+<path d="M33.5 31q1 10 9.5 11 8.5-1 9.5-11-2 5-9.5 5t-9.5-5Z" fill="#2a1d17"/>
+<circle cx="39" cy="29" r="1.2" fill="#1d1512"/><circle cx="47" cy="29" r="1.2" fill="#1d1512"/>
+<path d="M40 35q3 2 6 0" stroke="#fff" stroke-width="1.2" fill="none"/>
+<path d="M42 21h2v5h-2Z" fill="#c8102e"/>
+</g>
+<g id="br">
+<path d="M70 60h28l8 52H62Z" fill="#d8431f"/><path d="M62 106h44l.8 6H61.2Z" fill="#e0b13a"/>
+<path d="M76 62l-4 50M84 62v50M92 62l4 50" stroke="#b8341a" stroke-width="1.4"/>
+<path d="M70 44q14-6 28 0l2 18H68Z" fill="#c8102e"/>
+<path d="M68 46l22 0L72 76l-6-2Z" fill="#ef6a2a"/><path d="M66 74l6 2 18-30" stroke="#e0b13a" stroke-width="2.2" fill="none"/>
+<path d="M66 50q-3 14 0 24h4l1-22ZM102 50q3 14 0 24h-4l-1-22Z" fill="#c8102e"/>
+<circle cx="68" cy="76" r="2.8" fill="#b97b52"/><circle cx="100" cy="76" r="2.8" fill="#b97b52"/>
+<rect x="80.5" y="40" width="7" height="6" fill="#b07049"/>
+<path d="M78 45q6 6 12 0" stroke="#e0b13a" stroke-width="2.2" fill="none"/>
+<circle cx="84" cy="32" r="10" fill="#c2855c"/>
+<path d="M73.5 32q-1-14 10.5-14t10.5 14q-2-8-10.5-8.5T73.5 32Z" fill="#1d1512"/>
+<circle cx="95" cy="30" r="5.5" fill="#1d1512"/>
+<g fill="#fff"><circle cx="97" cy="25" r="1.4"/><circle cx="99.5" cy="28" r="1.4"/><circle cx="100" cy="32" r="1.4"/><circle cx="98.5" cy="35.5" r="1.4"/></g>
+<circle cx="84" cy="27" r="1.2" fill="#c8102e"/>
+<circle cx="80.5" cy="32" r="1.1" fill="#1d1512"/><circle cx="87.5" cy="32" r="1.1" fill="#1d1512"/>
+<path d="M81.5 36.5q2.5 2 5 0" stroke="#7a2a1a" stroke-width="1.1" fill="none"/>
+<circle cx="74.5" cy="35" r="1.6" fill="#e0b13a"/>
+</g></symbol>
+<symbol id="feast" viewBox="0 0 120 120"><rect width="120" height="120" fill="#1f2a3d"/><circle cx="60" cy="50" r="46" fill="#26344b"/>
+<g fill="#f2d48a"><path d="M16 18l1.5 3.5L21 23l-3.5 1.5L16 28l-1.5-3.5L11 23l3.5-1.5Z"/><path d="M104 14l1.2 2.8 2.8 1.2-2.8 1.2-1.2 2.8-1.2-2.8-2.8-1.2 2.8-1.2Z"/><circle cx="100" cy="58" r="1.3"/><circle cx="14" cy="62" r="1.3"/><circle cx="60" cy="10" r="1.1"/></g>
+<ellipse cx="60" cy="114" rx="46" ry="4" fill="#141c2a"/>
+<path d="M30 78h11l-.5 34H30.5ZM45 78h11l-.5 34H45.5Z" fill="#111a33"/>
+<path d="M29 110h12v3H28ZM44.5 110h12v3h-13Z" fill="#000"/>
+<path d="M26 44q17-6 34 0l2 36H24Z" fill="#17234a"/>
+<path d="M38 43l5 16 5-16Z" fill="#fff"/><path d="M38 43l5 16-9-12ZM48 43l-5 16 9-12Z" fill="#0e1631"/>
+<path d="M40.5 45h5l-2.5 3Z" fill="#c8102e"/><path d="M39 44.5l4 2 4-2v3l-4-1-4 1Z" fill="#c8102e"/>
+<path d="M22 48q-3 18 0 30h5l1-28ZM64 48q3 18 0 30h-5l-1-28Z" fill="#17234a"/>
+<circle cx="24.5" cy="80" r="3" fill="#b97b52"/><circle cx="61.5" cy="80" r="3" fill="#b97b52"/>
+<path d="M51 54h6v2h-6Z" fill="#f2d48a"/>
+<rect x="39" y="38" width="8" height="6" fill="#b07049"/>
+<circle cx="43" cy="30" r="11" fill="#b97b52"/>
+<path d="M32 28q0-13 11-13t11 13q-3-7-11-7t-11 7Z" fill="#1d1512"/>
+<path d="M33.5 31q1 10 9.5 11 8.5-1 9.5-11-2 5-9.5 5t-9.5-5Z" fill="#2a1d17"/>
+<circle cx="39" cy="29" r="1.2" fill="#1d1512"/><circle cx="47" cy="29" r="1.2" fill="#1d1512"/>
+<path d="M40 35q3 2 6 0" stroke="#fff" stroke-width="1.2" fill="none"/>
+<path d="M76 60h16q14 26 18 52H58q4-26 18-52Z" fill="#c9a7d9"/>
+<path d="M76 60h16q14 26 18 52H58q4-26 18-52Z" fill="url(#shim)" opacity=".55"/>
+<path d="M58 106h52l.6 6H57.4Z" fill="#e8d6a2"/>
+<path d="M78 64q-6 24-10 48M84 64v48M90 64q6 24 10 48" stroke="#b48fc6" stroke-width="1.2" fill="none"/>
+<path d="M73 44q11-5 22 0l-2 17H75Z" fill="#b48fc6"/><path d="M75 58h18v3H75Z" fill="#e8d6a2"/>
+<path d="M72 45q-10 30-6 56l6-2q-2-26 4-52Z" fill="#efe6f5" opacity=".8"/>
+<path d="M70 48q-3 14 0 22h4l1-20ZM98 48q3 14 0 22h-4l-1-20Z" fill="#b97b52"/>
+<circle cx="72" cy="72" r="2.6" fill="#b97b52"/><circle cx="96" cy="72" r="2.6" fill="#b97b52"/>
+<rect x="80.5" y="39" width="7" height="6" fill="#b07049"/>
+<path d="M79 44q5 5 10 0" stroke="#e8d6a2" stroke-width="2" fill="none"/>
+<path d="M73 33q-2-16 11-16t11 16q1 12 3 18l-5-2-2-12H78l-2 12-5 2q2-6 2-18Z" fill="#1d1512"/>
+<circle cx="84" cy="31" r="10" fill="#c2855c"/>
+<path d="M73.5 31q-1-13 10.5-13t10.5 13q-3-7-10.5-7.5T73.5 31Z" fill="#1d1512"/>
+<circle cx="80.5" cy="31" r="1.1" fill="#1d1512"/><circle cx="87.5" cy="31" r="1.1" fill="#1d1512"/>
+<path d="M81.5 35.5q2.5 2 5 0" stroke="#7a2a1a" stroke-width="1.1" fill="none"/>
+<circle cx="74" cy="35" r="1.5" fill="#e8d6a2"/><circle cx="94" cy="35" r="1.5" fill="#e8d6a2"/>
+</symbol>
+<linearGradient id="shim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#f2d48a" stop-opacity=".6"/></linearGradient>
+</defs></svg>
+
+<script>
+{
+  const NS='http://www.w3.org/2000/svg';
+  // Scalloped seal edge
+  const sc=document.getElementById('scal');
+  let p='';const N=14,R1=92,R2=78;
+  for(let i=0;i<=N*8;i++){const a=i/(N*8)*Math.PI*2,r=R2+(R1-R2)*Math.abs(Math.cos(a*N/2));p+=(i?'L':'M')+(100+r*Math.cos(a)).toFixed(1)+' '+(100+r*Math.sin(a)).toFixed(1);}
+  sc.setAttribute('d',p+'Z');
+
+  // Embossed leaves on cover branches
+  const lv=document.getElementById('lv');let ls='',seed=7;
+  const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+  const leafAt=(x,y,a,s)=>'<path d="M0 0C6 -7 18 -7 26 0C18 7 6 7 0 0Z" transform="translate('+x+' '+y+') rotate('+a+') scale('+s+')" fill="#8fa98a" stroke="#b7cbb2" stroke-width="1"/>';
+  for(let i=0;i<30;i++){const t=i/29,x=-10+440*t,y=150-60*Math.sin(t*Math.PI)+(i%2?-4:4);ls+=leafAt(x,y,(i%2?-40:40)+rnd()*20-10,0.9+rnd()*.4);}
+  for(let i=0;i<10;i++){ls+=leafAt(i*20,60-30*Math.sin(i/9*Math.PI)*.6,(i%2?-50:30),.8);ls+=leafAt(250+i*18,34-10*Math.sin(i/9*Math.PI),(i%2?-35:45),.8);}
+  lv.innerHTML=ls;
+
+  // Flowers in the hero urns
+  const fl=document.getElementById('flw');let fs='';
+  [[76,630],[336,630]].forEach(([cx,cy])=>{for(let i=0;i<14;i++){const a=rnd()*Math.PI,r=8+rnd()*22;fs+='<use href="#bloom" x="'+(cx+Math.cos(a)*r*1.3-0)+'" y="'+(cy-Math.sin(a)*r)+'"/>';}});
+  fl.innerHTML=fs;
+
+  // Open cover
+  const cover=document.getElementById('cover');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const open=()=>{if(cover.classList.contains('open'))return;cover.classList.add('open');setTimeout(()=>{cover.style.display='none';},reduce?0:1250);};
+  cover.addEventListener('click',open);
+
+  // Links
+  const gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Praveen & Bharani Wedding (Sumuhurtham)')+'&dates=20261211T224000Z/20261212T004000Z&location='+encodeURIComponent('Sri Sai Vedika Function Hall, GNT Road, Tuni')+'&details='+encodeURIComponent('Sumuhurtham 4:10 AM IST (Friday night / early Saturday). Reception: Mon 14 Dec, 7 PM, Metro Convention, Vizianagaram.');
+  document.getElementById('saveTop').href=gcal;document.getElementById('saveNav').href=gcal;
+  const msg='శివ్వా వారి వివాహ ఆహ్వానం\nచి॥ వెంకట సాయి ప్రవీణ్ & చి॥ల॥సౌ॥ భరణి జగదాంబ\n\nసుముహూర్తం: 11-12-2026 శుక్రవారం రాత్రి 4:10 గం॥ (తెల్లవారితే శనివారం)\nవేదిక: శ్రీ సాయి వేదిక ఫంక్షన్ హాల్, జి.యన్.టి. రోడ్, తుని\nMap: https://www.google.com/maps/search/?api=1&query=Sri+Sai+Vedika+Function+Hall+GNT+Road+Tuni\n\nవిందు (రిసెప్షన్): 14-12-2026 సోమవారం రాత్రి 7:00 గం॥ల నుండి\nమెట్రో కన్వెన్షన్ (కళ్యాణ మస్తు హాల్), ప్రదీప్ నగర్, విజయనగరం\nMap: https://link.getqr.com/u8oY4Oc';
+  const wa='https://wa.me/?text='+encodeURIComponent(msg);
+  document.getElementById('waTop').href=wa;document.getElementById('waNav').href=wa;
+  const scroller=document.getElementById('scroll');
+  document.getElementById('dirNav').addEventListener('click',()=>{open();const v=document.getElementById('venues');scroller.scrollTo({top:v.offsetTop-10});});
+  document.getElementById('fsBtn').addEventListener('click',()=>{const el=document.documentElement;try{const r=document.fullscreenElement?document.exitFullscreen():el.requestFullscreen();if(r&&r.catch)r.catch(()=>{});}catch(e){}});
+
+  // Party poppers on reveal
+  const burst=()=>{
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    const c=document.createElement('canvas');c.setAttribute('aria-hidden','true');
+    c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45';
+    document.body.appendChild(c);const x=c.getContext('2d'),d=devicePixelRatio||1;
+    const W=innerWidth,H=innerHeight;c.width=W*d;c.height=H*d;x.scale(d,d);
+    const box=document.querySelector('.scr').getBoundingClientRect();
+    const cols=['#d9b467','#b8893d','#f2d48a','#7b1430','#c8102e','#3d5a3c','#6f8a6a','#fff7e6','#e9890f'];
+    const P=[];
+    const shoot=(ox,oy,dir)=>{for(let i=0;i<90;i++){const a=(-90+dir*(18+Math.random()*42))*Math.PI/180,v=9+Math.random()*9;
+      P.push({x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:Math.random()*6.28,vr:(Math.random()-.5)*.35,w:6+Math.random()*6,h:3+Math.random()*5,c:cols[i%cols.length],s:Math.random()<.25});}};
+    shoot(Math.max(20,box.left+10),Math.min(H-20,box.bottom),1);
+    shoot(Math.min(W-20,box.right-10),Math.min(H-20,box.bottom),-1);
+    for(let i=0;i<50;i++)P.push({x:box.left+Math.random()*box.width,y:box.top-20-Math.random()*60,vx:(Math.random()-.5)*2,vy:Math.random()*2,r:Math.random()*6.28,vr:(Math.random()-.5)*.3,w:7,h:4,c:cols[i%cols.length],s:false});
+    const t0=performance.now();
+    const step=t=>{const e=t-t0;x.clearRect(0,0,W,H);
+      for(const p of P){p.vy+=.32;p.vx*=.985;p.vy*=.985;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;
+        x.save();x.globalAlpha=Math.max(0,1-Math.max(0,e-2200)/900);x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;
+        if(p.s){x.beginPath();x.arc(0,0,p.h*.8,0,7);x.fill();}else x.fillRect(-p.w/2,-p.h/2,p.w,p.h*Math.abs(Math.cos(p.r*2)));x.restore();}
+      if(e<3200)requestAnimationFrame(step);else c.remove();};
+    requestAnimationFrame(step);
+  };
+
+  // Scratch heart
+  const cv=document.getElementById('scr'),ctx=cv.getContext('2d');
+  let down=false,done=false,W=0,H=0;
+  const paint=()=>{
+    if(done)return;
+    const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;W=r.width;H=r.height;
+    if(!W||!H)return;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    ctx.globalCompositeOperation='source-over';ctx.clearRect(0,0,W,H);
+    const s=Math.min(W,H)*0.98,cx=W/2,top=(H-s*0.92)/2;
+    ctx.beginPath();
+    ctx.moveTo(cx,top+s*0.92);
+    ctx.bezierCurveTo(cx-s*0.62,top+s*0.5,cx-s*0.56,top-s*0.02,cx-s*0.27,top+s*0.02);
+    ctx.bezierCurveTo(cx-s*0.1,top+s*0.04,cx-s*0.02,top+s*0.14,cx,top+s*0.2);
+    ctx.bezierCurveTo(cx+s*0.02,top+s*0.14,cx+s*0.1,top+s*0.04,cx+s*0.27,top+s*0.02);
+    ctx.bezierCurveTo(cx+s*0.56,top-s*0.02,cx+s*0.62,top+s*0.5,cx,top+s*0.92);
+    const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#6f8a6a');g.addColorStop(1,'#4c6649');
+    ctx.fillStyle=g;ctx.fill();
+    ctx.save();ctx.clip();let sd=3;const rr=()=>(sd=sd*16807%2147483647)/2147483647;
+    for(let i=0;i<160;i++){ctx.fillStyle=i%3?'rgba(255,255,255,.75)':'#e3c06e';ctx.beginPath();ctx.arc(rr()*W,rr()*H,rr()*1.8+.4,0,7);ctx.fill();}
+    ctx.restore();
+    ctx.fillStyle='#f4ecd8';ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.font='600 17px Montserrat, sans-serif';ctx.fillText('SCRATCH HERE',cx,top+s*0.42);
+    ctx.font='500 13px Montserrat, sans-serif';ctx.fillText('To unveil the muhurtham',cx,top+s*0.42+24);
+  };
+  const reveal=()=>{if(done)return;done=true;cv.classList.add('gone');burst();document.getElementById('revd').classList.add('on');document.getElementById('revBtn').style.display='none';};
+  const at=e=>{const r=cv.getBoundingClientRect();ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(e.clientX-r.left,e.clientY-r.top,22,0,7);ctx.fill();};
+  const pct=()=>{const d=ctx.getImageData(0,0,cv.width,cv.height).data;let a=0,c=0;for(let i=3;i<d.length;i+=80){a++;if(d[i]<30)c++;}return c/a;};
+  let start=0;
+  cv.addEventListener('pointerdown',e=>{down=true;if(!start)start=pct();cv.setPointerCapture(e.pointerId);at(e);});
+  cv.addEventListener('pointermove',e=>{if(down)at(e);});
+  cv.addEventListener('pointerup',()=>{down=false;if(pct()-start>.3)reveal();});
+  document.getElementById('revBtn').addEventListener('click',reveal);
+  const cvObs=new ResizeObserver(paint);cvObs.observe(cv);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(paint);
+
+  // Video reel
+  const vm=document.getElementById('vm'),vv=document.getElementById('vmV');
+  document.getElementById('vrBtn').addEventListener('click',()=>{vm.classList.add('on');try{const r=vv.play();if(r&&r.catch)r.catch(()=>{});}catch(e){}});
+  const vclose=()=>{vm.classList.remove('on');try{vv.pause();}catch(e){}};
+  document.getElementById('vmX').addEventListener('click',vclose);
+  vm.addEventListener('click',e=>{if(e.target===vm)vclose();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')vclose();});
+
+  // Download via Claude downloads capability when available; plain link elsewhere
+  const dlA=document.querySelector('.vmf a');let dlNs=null;
+  try{if(window.claude&&window.claude.use)window.claude.use('downloads').then(n=>{dlNs=n;}).catch(()=>{});}catch(e){}
+  dlA.addEventListener('click',async e=>{
+    if(!dlNs)return;
+    e.preventDefault();
+    const label=dlA.lastChild;const old=label.textContent;
+    try{label.textContent='PREPARING…';const blob=await (await fetch(dlA.getAttribute('href'))).blob();label.textContent=old;await dlNs.save({filename:dlA.getAttribute('download'),data:blob});label.textContent='SAVED';setTimeout(()=>{label.textContent=old;},2500);}
+    catch(err){label.textContent=old;}
+  });
+
+  // Countdown to 04:10 IST, 12 Dec 2026
+  const T=Date.UTC(2026,11,11,22,40,0),pad=n=>String(n).padStart(2,'0');
+  const tick=()=>{const ms=T-Date.now();
+    if(ms<=0){document.getElementById('cd').style.display='none';document.getElementById('until').textContent='The sacred muhurtham has taken place. Thank you for your blessings!';return false;}
+    const s=Math.floor(ms/1000);
+    document.getElementById('d').textContent=pad(Math.floor(s/86400));
+    document.getElementById('h').textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById('m').textContent=pad(Math.floor(s%3600/60));
+    document.getElementById('s').textContent=pad(s%60);return true;};
+  if(tick())setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
