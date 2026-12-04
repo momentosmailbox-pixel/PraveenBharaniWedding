@@ -40,6 +40,7 @@ body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);col
 <div class="brand"><svg width="16" height="15" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15 1 11 1 6.5A5.5 5.5 0 0 1 12 4a5.5 5.5 0 0 1 11 2.5C23 11 19 15 12 21Z" fill="#d9b467"/></svg><span>Bharani &amp; Praveen's Wedding Invitation</span></div>
 <div class="tbtns">
 <button class="tb" id="fsBtn" type="button" aria-label="Full screen mode"><svg width="12" height="14" viewBox="0 0 12 16" aria-hidden="true"><rect x="1" y="1" width="10" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="12.5" r="1" fill="currentColor"/></svg><span>Full Screen Mode</span></button>
+<button class="tb" id="muBtn" type="button" aria-label="Play music" aria-pressed="false"><svg width="13" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="18" cy="16" r="3" fill="currentColor"/></svg><span id="muLbl">Play Music</span></button>
 <a class="tb wa" id="waTop" href="#" target="_blank" rel="noopener" aria-label="Share on WhatsApp"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.2 1-2.5c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.5Z" fill="currentColor"/></svg><span>Share on WhatsApp</span></a>
 </div>
 </header>
@@ -472,6 +473,16 @@ body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);col
   const open=()=>{if(cover.classList.contains('open'))return;cover.classList.add('open');setTimeout(()=>{cover.style.display='none';},reduce?0:1250);};
   cover.addEventListener('click',open);
 
+  // Background music: starts when the invitation is opened
+  const mu=new Audio('music.mp3');mu.loop=true;mu.volume=.7;
+  const muBtn=document.getElementById('muBtn'),muLbl=document.getElementById('muLbl');
+  const muSet=on=>{muLbl.textContent=on?'Pause Music':'Play Music';muBtn.setAttribute('aria-pressed',on?'true':'false');muBtn.setAttribute('aria-label',on?'Pause music':'Play music');};
+  const muPlay=()=>{try{const r=mu.play();if(r&&r.then)r.then(()=>muSet(true)).catch(()=>muSet(false));else muSet(true);}catch(e){muSet(false);}};
+  const muStop=()=>{try{mu.pause();}catch(e){}muSet(false);};
+  muBtn.addEventListener('click',()=>{mu.paused?muPlay():muStop();});
+  let muWas=false;
+  cover.addEventListener('click',muPlay);
+
   // Links
   const gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Bharani & Praveen Wedding')+'&dates=20261211T133000Z/20261212T004000Z&location='+encodeURIComponent('Sri Sai Vedika Function Hall, GNT Road, Tuni')+'&details='+encodeURIComponent('Reception & Dinner from 7:00 PM, Friday 11 Dec. Sumuhurtham 4:10 AM IST (early hours of Saturday). Sri Sai Vedika Function Hall, GNT Road, Tuni.');
   document.getElementById('saveTop').href=gcal;document.getElementById('saveNav').href=gcal;
@@ -544,8 +555,8 @@ body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);col
 
   // Video reel
   const vm=document.getElementById('vm'),vv=document.getElementById('vmV');
-  document.getElementById('vrBtn').addEventListener('click',()=>{vm.classList.add('on');try{const r=vv.play();if(r&&r.catch)r.catch(()=>{});}catch(e){}});
-  const vclose=()=>{vm.classList.remove('on');try{vv.pause();}catch(e){}};
+  document.getElementById('vrBtn').addEventListener('click',()=>{muWas=!mu.paused;if(muWas){try{mu.pause();}catch(e){}}vm.classList.add('on');try{const r=vv.play();if(r&&r.catch)r.catch(()=>{});}catch(e){}});
+  const vclose=()=>{vm.classList.remove('on');try{vv.pause();}catch(e){}if(muWas){muPlay();muWas=false;}};
   document.getElementById('vmX').addEventListener('click',vclose);
   vm.addEventListener('click',e=>{if(e.target===vm)vclose();});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')vclose();});
