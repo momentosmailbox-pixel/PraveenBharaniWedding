@@ -88,6 +88,7 @@ body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);col
 </svg>
 </button>
 <button class="pill" id="openPill" type="button"><i>&#9654;</i>TAP TO OPEN</button>
+<p class="lbl" style="margin:-4px 0 0;font-size:11px;letter-spacing:.18em;color:#eef2e6;opacity:.9">WITH MUSIC &#9835;</p>
 <p class="lbl" style="margin:4px 0 0;color:#eef2e6;font-size:13px">ఆహ్వానం తెరవండి</p>
 </div>
 </div>
@@ -487,6 +488,10 @@ body{background:radial-gradient(ellipse at 50% 40%,#2f3a2d,var(--night) 70%);col
   muBtn.addEventListener('click',()=>{mu.paused?muPlay():muStop();});
   let muWas=false;
   cover.addEventListener('click',muPlay);
+  // Try to start music as early as the browser allows: on load, then on the first touch/click/key anywhere
+  try{const r=mu.play();if(r&&r.then)r.then(()=>muSet(true)).catch(()=>{});}catch(e){}
+  const muFirst=()=>{if(mu.paused&&!muWas)muPlay();['pointerdown','touchend','keydown'].forEach(ev=>document.removeEventListener(ev,muFirst,true));};
+  ['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,muFirst,true));
 
   // Links
   const gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Praveen & Bharani Wedding (Sumuhurtham)')+'&dates=20261211T224000Z/20261212T004000Z&location='+encodeURIComponent('Sri Sai Vedika Function Hall, GNT Road, Tuni')+'&details='+encodeURIComponent('Sumuhurtham 4:10 AM IST (Friday night / early Saturday). Reception: Mon 14 Dec, 7 PM, Metro Convention, Vizianagaram.');
